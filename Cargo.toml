@@ -6,7 +6,6 @@ authors = ["Frank Denis <github@pureftpd.org>"]
 description = "PolymurHash non-cryptographic 64-bit universal hash function with seeded hashing, Hasher support, and no_std compatibility"
 keywords = ["hash", "hashing", "polymur", "hasher", "no-std"]
 license = "MIT"
-homepage = "https://github.com/jedisct1/rust-polymur-hash"
 repository = "https://github.com/jedisct1/rust-polymur-hash"
 readme = "README.md"
 categories = ["no-std", "algorithms"]
