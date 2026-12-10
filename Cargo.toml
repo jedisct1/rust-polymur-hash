@@ -9,6 +9,7 @@ license = "MIT"
 repository = "https://github.com/jedisct1/rust-polymur-hash"
 readme = "README.md"
 categories = ["no-std", "algorithms"]
+include = ["/src/**/*.rs", "/README.md", "/LICENSE"]
 
 [[bench]]
 name = "benchmark"
